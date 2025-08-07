@@ -4,7 +4,7 @@
 #
 
 
-# Basic data types in Python: Numbers, Strings, Booleans, Sequences, Dictionaries
+# Basic data types in Python: Numbers, Strings, Booleans, Sequences, Dictionariesdi
 myint = 5
 myfloat = 13.2
 mystr = "This is a string"
